@@ -1,36 +1,47 @@
-# Projet sur Programmation avec Python (Master 2 Stratégies informationnelles et documents numériques, Université Jean Moulin Lyon3)
+# K-POP+
 
-Dans le cadre du projet « Programmation avec Python », un site web consacré à la K-pop (musique pop coréenne) sera créé au cours de la deuxième année de master. Ce projet attendait depuis longtemps d'être réalisé.
+Plateforme web dédiée à l'univers de la musique pop sud-coréenne.
 
+K-POP+ est un projet personnel qui rassemble au même endroit des informations sur la K-pop, pour les fans comme pour les personnes qui découvrent cet univers. Je l'ai conçu et développé moi-même : architecture de l'information, UX/UI design et développement web.
 
+## Fonctionnalités
 
-Ce site sera un portail sur lequel les utilisateurs pourront :
+* **Actualités** : articles avec tags colorés, filtres par tag et par date de publication, pagination
+* **Artistes** : annuaire des groupes (masculins, féminins, mixtes) et des artistes solo, avec une page de profil pour chacun, une navigation alphabétique et une navigation par membres sur les pages de groupes
+* **Événements** : calendrier avec légende par type d'événement, filtrable par artiste, mois et année
+* **Classements** : classements mensuels des artistes
+* **Comebacks** : dernières sorties musicales
+* **Recherche** : filtres par type de contenu, résultats classés par catégories
+* Contenus reliés entre eux (d'une actualité à un artiste, par exemple) et vidéos YouTube intégrées aux articles
 
-* lire les actualités dans le domaine de la K-pop,
-* obtenir des informations générales sur les artistes,
-* consulter les événements liés à la K-pop,
-* consulter le rating mensuel des groupes (hommes et femmes).
+## Technologies
 
-Ce lien présente une visualisation de la page d'accueil : https://www.canva.com/design/DAGAEpYpeLg/xHmQVY0hLYEkKHPCxu4GTw/edit?utm\_content=DAGAEpYpeLg\&utm\_campaign=designshare\&utm\_medium=link2\&utm\_source=sharebutton
+Django, HTML, CSS, JavaScript
 
-Ce projet a été lancé à l'origine lorsque j'étais en Licence Informatique. Lien vers mon code :
-https://github.com/Yodzoro/PROJECT\_web
+## Structure du projet
 
-Vous pouvez également consulter ce projet en détail sur mon site web en cliquant sur le lien suivant :
-https://zhurina.fr/projets/kpopplus/
+Le projet est divisé en une configuration générale et plusieurs applications Django :
 
-Remarque : Certains éléments du code de ce projet ont été empruntés à mon ancien code. Seuls le design a été repensé et adapté à Django (et non à PHP) et une partie du code permettant d'afficher les vidéos YouTube a été modifiée, car sinon les vidéos ne s'affichaient pas (nouvelle politique d'affichage des vidéos, si j'ai bien compris...).
+* `kpopsite` : configuration générale
+* `main` : pages principales du site
+* `news` : actualités
+* `artists` : artistes
+* `events` : événements
 
-La base de données est divisée en 3 applications principales :
+Rôles : administrateur, éditeur d'actualités et visiteurs du site.
 
-* Actualités (News),
-* Artistes (Artists),
-* Événements (Events).
-Les 2 utilisateurs peuvent être l'administrateur, l'éditeur d'actualités ou les utilisateurs du site eux-mêmes.
-Pour expliquer en détail le fonctionnement du projet, le travail sera divisé en sections avec des applications du site, donc :
-Général kpopsite;
-Main ;
-Events ;
-Artists ;
-News.
+## État du projet
+
+Le site n'est pas encore en ligne et une partie des contenus reste à finaliser. Les rubriques « À propos », « Guide » et « Quiz » sont en cours de conception.
+
+Prochaines étapes : finalisation des contenus, rubriques Guide et Quiz, version multilingue (français, espagnol, russe) et tests utilisateurs.
+
+## Liens
+
+* Présentation détaillée du projet : https://zhurina.fr/fr/projets/kpopplus/
+* Version initiale du projet (PHP) : https://github.com/Yodzoro/PROJECT_web
+
+## Remarque
+
+Ce projet reprend en partie le code d'une version précédente, commencée pendant ma Licence Informatique. Le design a été repensé et le projet adapté à Django (et non plus à PHP). Le code d'affichage des vidéos YouTube a aussi été modifié, car l'ancien code ne fonctionnait plus.
 
